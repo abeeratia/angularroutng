@@ -1,0 +1,25 @@
+<div class="container mt-4">
+  <h3 class="text-primary mb-3">Student List</h3>
+  <table class="table table-bordered table-striped">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Department</th>
+        <th>Course</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (student of students; track student.id) {
+        <tr>
+          <td>{{ student.id }}</td>
+          <td>{{ student.name }}</td>
+          <td>{{ student.age }}</td>
+          <td>{{ student.department }}</td>
+          <td>{{ student.course }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

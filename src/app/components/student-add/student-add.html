@@ -1,0 +1,30 @@
+<div class="container mt-4">
+  <h3 class="text-primary mb-3">Add New Student</h3>
+
+  <div class="mb-3">
+    <label class="form-label">ID</label>
+    <input type="number" [(ngModel)]="newStudent.id" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Name</label>
+    <input type="text" [(ngModel)]="newStudent.name" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Age</label>
+    <input type="number" [(ngModel)]="newStudent.age" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Department</label>
+    <input type="text" [(ngModel)]="newStudent.department" class="form-control" />
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Course</label>
+    <input type="text" [(ngModel)]="newStudent.course" class="form-control" />
+  </div>
+
+  <button (click)="addStudent()" class="btn btn-primary">Add</button>
+</div>

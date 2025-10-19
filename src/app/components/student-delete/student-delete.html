@@ -1,0 +1,10 @@
+<div class="container mt-4">
+  <h3 class="text-danger mb-3">Delete Student</h3>
+
+  <div class="mb-3">
+    <label class="form-label">Student ID</label>
+    <input type="number" [(ngModel)]="id" class="form-control" placeholder="Enter ID to delete" />
+  </div>
+
+  <button (click)="deleteStudent()" class="btn btn-danger">Delete</button>
+</div>

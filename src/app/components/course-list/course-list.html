@@ -1,0 +1,27 @@
+<div class="container mt-4">
+  <h3>Courses</h3>
+
+  <table class="table table-striped mt-3">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Department</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (course of courses; track course.id) {
+        <tr>
+          <td>{{ course.id }}</td>
+          <td>{{ course.name }}</td>
+          <td>{{ course.department }}</td>
+          <td>
+             <a class="btn btn-success btn-sm ms-2" routerLink="/updatecourse/{{course.id}}">update</a>
+            <button class="btn btn-danger btn-sm ms-2" (click)="deleteCourse(course.id)">Delete</button>
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
